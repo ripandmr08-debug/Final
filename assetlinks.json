@@ -1,8 +1,12 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.cleardoc.aipdf",
-        "sha256_cert_fingerprints": ["15:BB:F4:57:B6:10:27:29:36:B0:01:9D:03:91:3E:23:F2:5E:64:64:19:DC:59:F0:41:E8:C4:87:52:C5:C7:A0"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cleardoc.aipdf",
+      "sha256_cert_fingerprints": [
+        "15:BB:F4:57:B6:10:27:29:36:B0:01:9D:03:91:3E:23:F2:5E:64:64:19:DC:59:F0:41:E8:C4:87:52:C5:C7:A0"
+      ]
+    }
+  }
+]
